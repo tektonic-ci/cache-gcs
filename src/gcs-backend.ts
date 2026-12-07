@@ -35,7 +35,7 @@ export const DEFAULT_GCS_COMPRESSION_LEVEL = 3;
  * `gcs({ bucket, image: DEFAULT_GCS_CACHE_IMAGE })`.
  */
 export const DEFAULT_GCS_CACHE_IMAGE =
-    "ghcr.io/pfenerty/apko-cicd/gcloud:581.0.0" as const;
+    "ghcr.io/pfenerty/apko-cicd/gcloud:594.0.1" as const;
 
 /** Options for constructing a {@link GcsBackend}. */
 export interface GcsBackendOptions {
